@@ -11,15 +11,16 @@ The portfolio introduces Calvin, presents selected software and client work, out
 ## Featured work
 
 - **CarelStock — Inventory & Storefront:** A full-stack inventory administration portal and public storefront for the Pretoria streetwear and canvas-art brand flying Jvck. Built with Java 21, Jakarta EE, PostgreSQL, Paystack, Cloudinary, and Docker.
+- **Dikotla — Pantry & Recipe Planner:** A React 19 SPA backed by Java 21, Spring Boot 4, and PostgreSQL with Flyway migrations. Pantry-driven recipe matching, JPQL `JOIN FETCH` queries, JUnit 5/Mockito tests, and Docker.
 - **Mboni Bhila Projects (Pty) Ltd:** A mobile-first website for a South African renovations, carpentry, shuttle, and décor business, with quote and booking inquiries routed to email and WhatsApp.
 
 ## Technology
 
-The portfolio highlights Java 21, Jakarta EE (Servlets, JSP, and WebFilters), JDBC, HikariCP, PostgreSQL, Spring Boot (in progress), Docker, Render, HTML, CSS, JavaScript, Bootstrap 5, Python, Git, GitHub, and Linux.
+The portfolio highlights Java 21, Jakarta EE (Servlets, JSP, and WebFilters), Spring Boot 4, React 19, JDBC, HikariCP, PostgreSQL, Flyway, Docker, Render, Railway, Vercel, HTML, CSS, JavaScript, Bootstrap 5, Python, Git, GitHub, and Linux.
 
 ## Credentials
 
-The main page features selected credentials. The [certificate archive](./certificates.html) provides certificate images, verification links, and a slide viewer with keyboard and touch navigation.
+The main page features selected credentials, including HackerRank Java (Basic) and Credly-verified Cisco badges. The [certificate archive](./certificates.html) provides certificate images, verification links, and a slide viewer with keyboard and touch navigation.
 
 ## Contact
 
